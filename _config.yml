@@ -1,7 +1,7 @@
-# rora.es is built by GitHub Pages (Jekyll). Pages with front matter use _layouts/default.html;
+# rora.es is built by GitHub Pages (Jekyll). 27.11: company pages moved to dancingdocs.com — layout pereezd redirects each page there. Pages with front matter use _layouts/default.html;
 # files without front matter (legal.html, privacy.html, 404.html, css, js, fonts) are copied as they are.
 url: "https://rora.es"
-title: "AURORA AI OCR"
+title: "Dancing Docs"
 plugins:
   - jekyll-sitemap
 exclude:
@@ -10,7 +10,7 @@ defaults:
   - scope:
       path: ""
     values:
-      layout: default
+      layout: pereezd   # 27.11: все страницы — на dancingdocs.com (старый вид: default)
   - scope:
       path: "Aurora_OCR_pitch_deck.pdf"
     values:

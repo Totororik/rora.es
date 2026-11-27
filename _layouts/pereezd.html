@@ -1,0 +1,16 @@
+<!doctype html>
+{%- comment -%}
+27.11 (хозяин: «ничего заброшенного со старыми AURORA»): страницы компании переехали на dancingdocs.com — каждая
+страница rora.es сразу переводит на такую же страницу там (тот же путь, тот же язык). Для поиска — canonical на новый
+адрес. Тестовая копия (test.rora.es) ведёт на тестовую test.dancingdocs.com. Старый вид — _layouts/default.html.
+{%- endcomment -%}
+{%- assign NOVYJ = "https://dancingdocs.com" | append: page.url -%}
+<html lang="{{ page.lang | default: 'en' }}"><head><meta charset="utf-8">
+<title>Dancing Docs</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ NOVYJ }}">
+<meta http-equiv="refresh" content="0; url={{ NOVYJ }}">
+<script>location.replace((/^test[.-]/.test(location.hostname) ? 'https://test.dancingdocs.com' : 'https://dancingdocs.com') + location.pathname + location.search + location.hash);</script>
+<style>body{margin:0;background:#04060c;color:#eef3ff;font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:100vh}a{color:#3dffb4}</style>
+</head><body><p><a href="{{ NOVYJ }}">Dancing Docs →</a></p></body></html>
